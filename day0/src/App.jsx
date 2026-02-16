@@ -1,7 +1,8 @@
 import logo from './logo.svg';
 import './App.css';
+import Header from './components/header';
 
-function App() {
+export default function App() {
   return (
     <div>
     <h1>Hello World</h1>
@@ -10,4 +11,4 @@ function App() {
   );
 }
 
-export default App;
+ 

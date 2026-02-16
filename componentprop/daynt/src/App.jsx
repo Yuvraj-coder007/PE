@@ -12,6 +12,9 @@ export default function App() {
   const obj={name : "Raj",location : "India"}
   return (
     <>
+    <card>
+      <h2>Card Title</h2>
+    </card>
       <Name firstName="Yuvraj" lastName="Singh" />
       <Header title="React App" />
       <Header title="Thanks" />

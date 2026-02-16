@@ -1,0 +1,25 @@
+*{
+  background-color: lightblue;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: medium;
+}
+.mainbox{
+  background-color: red;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: medium;
+  border: 1px solid gray;
+}
+.title{
+  text-align: center;
+  color: Chartreuse;
+}
+.hymen{
+  text-align: center;
+  color: Chartreuse;
+}
